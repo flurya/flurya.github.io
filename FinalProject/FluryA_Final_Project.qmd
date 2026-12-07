@@ -14,7 +14,7 @@ library(ggplot2)
 library(crosstalk)
 ```
 
-On January 31st, 2020, The Untied States declared a public health emergency 
+On January 31st, 2020, The United States declared a public health emergency 
 for the corona virus: COVID-19. During which over 1.2 million Americans died.
 The pandemic officially ended on May 11th, 2023. However, for New York City 
 the impacts of COVID-19 did not end at the same time. The effects that
